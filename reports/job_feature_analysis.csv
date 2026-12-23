@@ -1,0 +1,9 @@
+,Legitimate,Fraudulent
+easy_money,0.0017,0.0129
+upfront_payment,0.0002,0.0023
+no_experience,0.0058,0.0491
+urgency,0.0055,0.0222
+personal_information,0.0059,0.0175
+remote_work,0.0144,0.1227
+external_contact,0.0033,0.0
+warning_indicator_count,0.0368,0.2266

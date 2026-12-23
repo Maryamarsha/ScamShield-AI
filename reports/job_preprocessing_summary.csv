@@ -1,0 +1,8 @@
+Metric,Value
+Original records,17880
+Invalid target rows removed,0
+Conflicting label rows removed,0
+Duplicate rows removed,329
+Final records,17551
+Legitimate jobs,16695
+Fraudulent jobs,856

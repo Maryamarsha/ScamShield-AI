@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Average_Precision,Threshold,True_Negatives,False_Positives,False_Negatives,True_Positives,Total_Testing_Records
+Optimized Linear SVM,0.9855118110236221,0.8818897637795275,0.7832167832167832,0.8296296296296296,0.9856195914903039,0.8999823674099583,-0.02269565763378978,3017,15,31,112,3175

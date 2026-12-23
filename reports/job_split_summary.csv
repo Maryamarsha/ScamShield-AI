@@ -1,0 +1,3 @@
+Dataset,Total_Records,Legitimate_Jobs,Fraudulent_Jobs,Percentage
+Training,12697,12127,570,80.0
+Testing,3175,3032,143,20.0
