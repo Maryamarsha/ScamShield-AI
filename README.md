@@ -2,6 +2,24 @@
 
 # 🛡️ ScamShield AI
 
+<p align="center">
+  <a href="https://scamshield-ai-uet.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Launch_Live_Demo-ScamShield_AI-6C3CE9?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch ScamShield AI">
+  </a>
+</p>
+
+<p align="center">
+  <b>Detect suspicious messages and fraudulent job advertisements using AI.</b>
+</p>
+
+<p align="center">
+  <a href="https://scamshield-ai-uet.streamlit.app/">🌐 Live Website</a>
+  •
+  <a href="https://github.com/Maryamarsha/ScamShield-AI">💻 GitHub Repository</a>
+</p>
+
+---
+
 ### Intelligent Multi-Category Online Scam Detection System
 
 **Detect • Analyze • Protect**
