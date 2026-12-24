@@ -26,47 +26,45 @@ TEXT_COLUMNS = [
 # Suspicious language patterns
 WARNING_PATTERNS = {
     "easy_money": (
-        r"\b(earn money|easy money|quick money|"
+        r"\b(?:earn money|easy money|quick money|"
         r"fast cash|unlimited income|"
         r"guaranteed income)\b"
     ),
 
     "upfront_payment": (
-        r"\b(registration fee|processing fee|"
+        r"\b(?:registration fee|processing fee|"
         r"training fee|upfront payment|"
         r"security deposit|application fee)\b"
     ),
 
     "no_experience": (
-        r"\b(no experience|"
+        r"\b(?:no experience|"
         r"no qualifications required|"
         r"no skills required)\b"
     ),
 
     "urgency": (
-        r"\b(apply immediately|urgent hiring|"
+        r"\b(?:apply immediately|urgent hiring|"
         r"limited time|act now|"
         r"start immediately|register today)\b"
     ),
 
     "personal_information": (
-        r"\b(bank details|bank account|"
+        r"\b(?:bank details|bank account|"
         r"credit card|social security number|"
         r"passport number|cnic|otp)\b"
     ),
 
     "remote_work": (
-        r"\b(work from home|"
+        r"\b(?:work from home|"
         r"work remotely|home based)\b"
     ),
 
     "external_contact": (
-        r"\b(whatsapp|telegram|"
+        r"\b(?:whatsapp|telegram|"
         r"contact directly|text us)\b"
     )
 }
-
-
 # Clean individual text values
 def clean_text(value):
 
